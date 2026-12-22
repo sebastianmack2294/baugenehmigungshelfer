@@ -28,10 +28,11 @@ Historische Fassungen
 13.05.2021 – 07.06.2022
 08.06.2022 – 31.12.2022
 01.01.2023 – 18.03.2024
-19.03.2024
+19.03.2024 – 22.12.2026
+23.12.2026
 Hauptinhalt
 Sächsische Bauordnung
-Vollzitat: Sächsische Bauordnung in der Fassung der Bekanntmachung vom 11. Mai 2016 (SächsGVBl. S. 186), die zuletzt durch Artikel 1 des Gesetzes vom 1. März 2024 (SächsGVBl. S. 169) geändert worden ist
+Vollzitat: Sächsische Bauordnung in der Fassung der Bekanntmachung vom 11. Mai 2016 (SächsGVBl. S. 186), die zuletzt durch Artikel 7 der Verordnung vom 25. November 2026 (SächsGVBl. S. 420) geändert worden ist
 Bekanntmachung
 der Neufassung der Sächsischen Bauordnung
 Vom 11. Mai 2016
@@ -1081,9 +1082,7 @@ Wohnungen
 (3) Jede Wohnung muss ein Bad mit Badewanne oder Dusche und eine Toilette haben.
 § 49
 Stellplätze, Garagen und Abstellplätze für Fahrräder
-(1) 1Soweit nicht in örtlichen Bauvorschriften nach § 89 Absatz 1 Nummer 4 geregelt, sind für Anlagen, bei denen ein Zu- und Abgangsverkehr mit Kraftfahrzeugen oder Fahrrädern zu erwarten ist, Stellplätze und Garagen, Fahrradabstellplätze sowie Gebäude für Fahrradabstellplätze in dem erforderlichen Umfang auf dem Baugrundstück oder in zumutbarer Entfernung davon auf einem geeigneten Grundstück herzustellen, dessen Benutzung für diesen Zweck rechtlich gesichert ist (notwendige Stellplätze und Garagen, Fahrradabstellplätze sowie Gebäude für Fahrradabstellplätze).
-2Dies gilt nicht, wenn bei einem rechtmäßig bestehenden Gebäude eine Wohnung geteilt oder Wohnraum durch Nutzungsänderung, durch Aufstocken des Gebäudes oder durch Ausbau des Dachraums geschaffen wird.
-3Die Zahl, Größe und Beschaffenheit der notwendigen Stellplätze und Garagen, Fahrradabstellplätze sowie Gebäude für Fahrradabstellplätze einschließlich des Mehrbedarfs bei Änderungen und Nutzungsänderungen der Anlagen ist zu bestimmen unter Berücksichtigung der Sicherheit und Leichtigkeit des Verkehrs, der Bedürfnisse des ruhenden Verkehrs sowie der Erschließung durch Einrichtungen des öffentlichen Personennahverkehrs.
+(1) 1Soweit nicht in örtlichen Bauvorschriften nach § 89 Absatz 1 Nummer 4 geregelt, sind für Anlagen, bei denen ein Zu- und Abgangsverkehr mit Kraftfahrzeugen oder Fahrrädern zu erwarten ist, Stellplätze und Garagen, Fahrradabstellplätze sowie Gebäude für Fahrradabstellplätze in dem erforderlichen Umfang auf dem Baugrundstück oder in zumutbarer Entfernung davon auf einem geeigneten Grundstück herzustellen, dessen Benutzung für diesen Zweck rechtlich gesichert ist (notwendige Stellplätze und Garagen, Fahrradabstellplätze sowie Gebäude für Fahrradabstellplätze). 2Dies gilt nicht, wenn bei einem rechtmäßig bestehenden Gebäude eine Wohnung geteilt oder Wohnraum durch Nutzungsänderung, durch Aufstocken des Gebäudes oder durch Ausbau des Dachraums geschaffen wird. 3Die Zahl, Größe und Beschaffenheit der notwendigen Stellplätze und Garagen, Fahrradabstellplätze sowie Gebäude für Fahrradabstellplätze einschließlich des Mehrbedarfs bei Änderungen und Nutzungsänderungen der Anlagen ist zu bestimmen unter Berücksichtigung der Sicherheit und Leichtigkeit des Verkehrs, der Bedürfnisse des ruhenden Verkehrs sowie der Erschließung durch Einrichtungen des öffentlichen Personennahverkehrs.
 (2) Erhebt die Gemeinde Ablösungsbeträge gemäß § 89 Absatz 1 Nummer 4, hat sie diese zu verwenden für
 1.
 die Herstellung zusätzlicher oder die Instandhaltung oder Modernisierung bestehender Parkeinrichtungen oder
@@ -1192,9 +1191,8 @@ die Landesdirektion Sachsen als obere Bauaufsichtsbehörde und
 3.
 das Staatsministerium für Regionalentwicklung als oberste Bauaufsichtsbehörde.
 2Für den Vollzug dieses Gesetzes sowie anderer öffentlich-rechtlicher Vorschriften für die Errichtung, Änderung, Nutzungsänderung und Beseitigung sowie die Nutzung und die Instandhaltung von Anlagen ist die untere Bauaufsichtsbehörde zuständig, soweit nichts anderes bestimmt ist.
-(2) 1Untere Bauaufsichtsbehörden sind auch die nach § 2 Absatz 2 des
-Sächsischen Kreisgebietsneugliederungsgesetzes vom 29. Januar 2008 (SächsGVBl. S. 102), das durch Artikel 7 des Gesetzes vom 18. Dezember 2013 (SächsGVBl. S. 970) geändert worden ist, eingekreisten Städte sowie Gemeinden, Verwaltungsverbände und erfüllende Gemeinden von Verwaltungsgemeinschaften, die dies bis zum 1. Oktober 2003 geworden sind. 2Die Zuständigkeit in dem Fall des Satzes 1 erlischt durch Erklärung der Gemeinde, des Verwaltungsverbands oder der erfüllenden Gemeinde einer Verwaltungsgemeinschaft gegenüber der obersten Bauaufsichtsbehörde. 3Die Erklärung einer erfüllenden Gemeinde bedarf der Zustimmung des Gemeinschaftsausschusses. 4Sie erlischt ferner, wenn die in Absatz 3 genannten Voraussetzungen nicht mehr erfüllt sind und die oberste Bauaufsichtsbehörde dies feststellt. 5Das Erlöschen ist im Sächsischen Gesetz- und Verordnungsblatt bekannt zu machen. 6Es wird mit Ablauf des auf die Bekanntmachung folgenden Monats wirksam.
-(3) 1Die Bauaufsichtsbehörden sind zur Durchführung ihrer Aufgaben ausreichend mit geeigneten Fachkräften zu besetzen und mit den erforderlichen Vorrichtungen auszustatten. 2Den Bauaufsichtsbehörden müssen insbesondere Personen, die die Befähigung zum höheren bautechnischen Verwaltungsdienst und die erforderlichen Kenntnisse der Bautechnik, der Baugestaltung und des öffentlichen Baurechts haben, und Personen, die die Befähigung zum Richteramt oder zum höheren Verwaltungsdienst haben, angehören. 3Die unteren Bauaufsichtsbehörden nach Absatz 2 können anstelle von Personen mit der Befähigung zum höheren bautechnischen Verwaltungsdienst auch Personen beschäftigen, die mindestens einen Fachhochschulabschluss der Fachrichtung Bauingenieurwesen oder Architektur erworben haben. 4Ausnahmen können hinsichtlich der unteren Bauaufsichtsbehörde von der oberen, im Übrigen von der obersten Bauaufsichtsbehörde gestattet werden.29
+(2) 1Untere Bauaufsichtsbehörden sind auch die nach § 2 Absatz 2 des Sächsischen Kreisgebietsneugliederungsgesetzes vom 29. Januar 2008 (SächsGVBl. S. 102), das durch Artikel 7 des Gesetzes vom 18. Dezember 2013 (SächsGVBl. S. 970) geändert worden ist, eingekreisten Städte sowie Gemeinden, Verwaltungsverbände und erfüllende Gemeinden von Verwaltungsgemeinschaften, die dies bis zum 1. Oktober 2003 geworden sind. 2Die Zuständigkeit in dem Fall des Satzes 1 erlischt durch Erklärung der Gemeinde, des Verwaltungsverbands oder der erfüllenden Gemeinde einer Verwaltungsgemeinschaft gegenüber der obersten Bauaufsichtsbehörde. 3Die Erklärung einer erfüllenden Gemeinde bedarf der Zustimmung des Gemeinschaftsausschusses. 4Sie erlischt ferner, wenn die in Absatz 3 genannten Voraussetzungen nicht mehr erfüllt sind und die oberste Bauaufsichtsbehörde dies feststellt. 5Das Erlöschen ist im Sächsischen Gesetz- und Verordnungsblatt29 bekannt zu machen.6Es wird mit Ablauf des auf die Bekanntmachung folgenden Monats wirksam.
+(3) 1Die Bauaufsichtsbehörden sind zur Durchführung ihrer Aufgaben ausreichend mit geeigneten Fachkräften zu besetzen und mit den erforderlichen Vorrichtungen auszustatten. 2Den Bauaufsichtsbehörden müssen insbesondere Personen, die die Befähigung zum höheren bautechnischen Verwaltungsdienst und die erforderlichen Kenntnisse der Bautechnik, der Baugestaltung und des öffentlichen Baurechts haben, und Personen, die die Befähigung zum Richteramt oder zum höheren Verwaltungsdienst haben, angehören. 3Die unteren Bauaufsichtsbehörden nach Absatz 2 können anstelle von Personen mit der Befähigung zum höheren bautechnischen Verwaltungsdienst auch Personen beschäftigen, die mindestens einen Fachhochschulabschluss der Fachrichtung Bauingenieurwesen oder Architektur erworben haben. 4Ausnahmen können hinsichtlich der unteren Bauaufsichtsbehörde von der oberen, im Übrigen von der obersten Bauaufsichtsbehörde gestattet werden.30
 § 58
 Aufgaben und Befugnisse der Bauaufsichtsbehörden
 (1) 1Die Aufgaben der unteren Bauaufsichtsbehörden sind Weisungsaufgaben. 2Das Weisungsrecht ist nicht beschränkt.
@@ -1223,7 +1221,7 @@ Anlagen, die nach dem Kreislaufwirtschaftsgesetz vom 24. Februar 2012 (BGBl. I S
 Anlagen, die nach dem Gesetz über überwachungsbedürftige Anlagen vom 27. Juli 2021 (BGBl. I S. 3146, 3162), in der jeweils geltenden Fassung, einer Genehmigung oder Erlaubnis bedürfen, und
 6.
 Anlagen, die einer Errichtungsgenehmigung nach dem Atomgesetz in der Fassung der Bekanntmachung vom 15. Juli 1985 (BGBl. I S. 1565), das zuletzt durch die Bekanntmachung vom 3. Januar 2022 (BGBl. I S. 14) geändert worden ist, in der jeweils geltenden Fassung, bedürfen.
-2Für Anlagen, bei denen ein anderes Gestattungsverfahren die Baugenehmigung, die Abweichung oder die Zustimmung einschließt oder die nach Satz 1 keiner Baugenehmigung oder Zustimmung bedürfen, nimmt die für den Vollzug der entsprechenden Rechtsvorschriften zuständige Behörde die Aufgaben und Befugnisse der Bauaufsichtsbehörde im Außenverhältnis wahr.30
+2Für Anlagen, bei denen ein anderes Gestattungsverfahren die Baugenehmigung, die Abweichung oder die Zustimmung einschließt oder die nach Satz 1 keiner Baugenehmigung oder Zustimmung bedürfen, nimmt die für den Vollzug der entsprechenden Rechtsvorschriften zuständige Behörde die Aufgaben und Befugnisse der Bauaufsichtsbehörde im Außenverhältnis wahr.31
 § 61
 Verfahrensfreie Bauvorhaben, Beseitigung von Anlagen
 (1) Verfahrensfrei sind
@@ -1409,14 +1407,14 @@ freistehenden Gebäuden der Gebäudeklassen 1 und 3 und
 3.
 sonstigen Anlagen, die keine Gebäude sind, mit einer Höhe bis zu 10 m.
 2Im Übrigen ist die beabsichtigte Beseitigung von Anlagen mindestens einen Monat zuvor der Bauaufsichtsbehörde anzuzeigen. 3Bei nicht freistehenden Gebäuden muss die Standsicherheit des Gebäudes oder der Gebäude, an die das zu beseitigende Gebäude angebaut ist, durch einen qualifizierten Tragwerksplaner im Sinne des § 66 Absatz 2 beurteilt und im erforderlichen Umfang nachgewiesen werden; die Beseitigung ist, soweit notwendig, durch einen qualifizierten Tragwerksplaner zu überwachen. 4Satz 3 gilt nicht, soweit an verfahrensfreie Gebäude angebaut ist. 5§ 72 Absatz 6 Nummer 3, Absatz 8 gilt entsprechend.
-(4) Verfahrensfrei sind Instandhaltungsarbeiten.31
+(4) Verfahrensfrei sind Instandhaltungsarbeiten.32
 § 62
 Genehmigungsfreistellung
 (1) 1Keiner Genehmigung bedarf unter den Voraussetzungen des Absatzes 2 die Errichtung, Änderung und Nutzungsänderung baulicher Anlagen. 2Dies gilt nicht für die Errichtung, Änderung oder Nutzungsänderung
 1.
 von Sonderbauten,
 2.
-von Anlagen, für die eine Umweltverträglichkeitsprüfung durchzuführen ist nach dem Gesetz über die Umweltverträglichkeitsprüfung in der Fassung der Bekanntmachung vom 18. März 2021 (BGBl. I S. 540), das durch Artikel 14 des Gesetzes vom 10. September 2021 (BGBl. I. S. 4147) geändert worden ist, oder dem Gesetz über die Umweltverträglichkeitsprüfung im Freistaat Sachsen vom 25. Juni 2019 (SächsGVBl. S. 525), das durch Artikel 2 des Gesetzes vom 20. August 2019 (SächsGVBl. S. 762) geändert worden ist, in den jeweils geltenden Fassungen, sowie
+von Anlagen, für die eine Umweltverträglichkeitsprüfung durchzuführen ist nach dem Gesetz über die Umweltverträglichkeitsprüfung in der Fassung der Bekanntmachung vom 18. März 2021 (BGBl. I S. 540), das durch Artikel 14 des Gesetzes vom 10. September 2021 (BGBl. I. 2S. 4147) geändert worden ist, oder dem Gesetz über die Umweltverträglichkeitsprüfung im Freistaat Sachsen vom 25. Juni 2019 (SächsGVBl. S. 525), das durch Artikel 2 des Gesetzes vom 20. August 2019 (SächsGVBl. S. 762) geändert worden ist, in den jeweils geltenden Fassungen, sowie
 3.
 a)
 eines oder mehrerer Gebäude, wenn dadurch dem Wohnen dienende Nutzungseinheiten mit einer Größe von insgesamt mehr als 5 000 m² Brutto-Grundfläche geschaffen werden, und
@@ -1424,7 +1422,7 @@ b)
 baulicher Anlagen, die öffentlich zugänglich sind, wenn dadurch die gleichzeitige Nutzung durch mehr als 100 zusätzliche Besucher ermöglicht wird,
 die innerhalb eines Achtungsabstandes eines Betriebsbereichs nach § 3 Absatz 5a des Bundes-Immissionsschutzgesetzes in der Fassung der Bekanntmachung vom 17. Mai 2013 (BGBl. I S. 1274; 2021 I S. 123), das zuletzt durch Artikel 1 des Gesetzes vom 24. September 2021 (BGBl. I S. 4458) geändert worden ist, in der jeweils geltenden Fassung, liegen.
 3In den Fällen des Satzes 2 Nummer 3 ist die Bauaufsichtsbehörde berechtigt, den Baubeginn in der Frist des Absatzes 3 Satz 3 zu untersagen und dem Bauherrn mitzuteilen, dass ein Genehmigungsverfahren durchgeführt werden soll, wenn in einem Wohngebiet im Sinne von Artikel 13 Absatz 1 Satz 2 Buchstabe c der Richtlinie 2012/18/EU des Europäischen Parlaments und des Rates vom 4. Juli 2012 zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG des Rates (ABl. L 197 vom 24.7.2012, S. 1) innerhalb des Achtungsabstandes nach Satz 2 Nummer 3 ein Gebäude, das dem Wohnen dient, errichtet werden soll.
-(2) Nach Absatz 1 ist ein Bauvorhaben genehmigungsfrei gestellt, wenn
+(2) 1Nach Absatz 1 ist ein Bauvorhaben genehmigungsfrei gestellt, wenn
 1.
 es im Geltungsbereich eines Bebauungsplans im Sinne von § 30 Absatz 1 oder §§ 12, 30 Absatz 2 des Baugesetzbuches liegt;
 2.
@@ -1433,7 +1431,7 @@ es den Festsetzungen des Bebauungsplans nicht widerspricht;
 die Erschließung im Sinne des Baugesetzbuches gesichert ist und
 4.
 die Gemeinde nicht innerhalb der Frist nach Absatz 3 Satz 3 erklärt, dass das vereinfachte Baugenehmigungsverfahren durchgeführt werden soll oder eine vorläufige Untersagung nach § 15 Absatz 1 Satz 2 des Baugesetzbuches beantragt.
-Nach Absatz 1 ist ein Bauvorhaben auch dann genehmigungsfrei gestellt, wenn
+2Nach Absatz 1 ist ein Bauvorhaben auch dann genehmigungsfrei gestellt, wenn
 1.
 es im Anwendungsbereich des § 34 des Baugesetzbuches liegt,
 2.
@@ -1442,7 +1440,7 @@ die Voraussetzungen des Satzes 1 Nummer 3 und 4 erfüllt sind und
 es sich um die Änderung oder Nutzungsänderung von Dachgeschossen zu Wohnzwecken einschließlich der Errichtung von Dachgauben handelt.
 (3) 1Der Bauherr hat die erforderlichen Unterlagen vor Baubeginn jeweils einfach bei der unteren Bauaufsichtsbehörde und der Gemeinde, wenn diese nicht Bauaufsichtsbehörde ist, einzureichen. 2Die Bauaufsichtsbehörde hat dem Bauherrn innerhalb von fünf Werktagen das Eingangsdatum der vollständigen Unterlagen zu bestätigen oder fehlende Unterlagen einmal nachzufordern. 3Mit dem Bauvorhaben darf drei Wochen nach dem von der Bauaufsichtsbehörde bestätigten Eingangsdatum begonnen werden, es sei denn die Bauaufsichtsbehörde untersagt den Baubeginn innerhalb dieser Frist. 4Sind Abweichungen nach § 67 Absatz 1 Satz 1 beantragt worden, darf mit der Bauausführung der davon betroffenen Teile des Bauvorhabens erst begonnen werden, wenn dem Antrag entsprochen wurde. 5Der Baubeginn ist zu untersagen, wenn die Gemeinde dem Bauherrn und der Bauaufsichtsbehörde vor Ablauf der Frist mitteilt, dass ein Genehmigungsverfahren durchgeführt werden soll oder sie eine Untersagung nach § 15 Absatz 1 Satz 2 des Baugesetzbuches beantragen wird, sowie wenn die Voraussetzungen der Absätze 1 und 2 nicht vorliegen. 6Will der Bauherr mit der Ausführung des Bauvorhabens mehr als drei Jahre, nachdem die Bauausführung nach Satz 3 zulässig geworden ist, beginnen, gelten die Sätze 1 bis 4 entsprechend.
 (4) 1Die Erklärung der Gemeinde nach Absatz 2 Nummer 4 erste Alternative kann insbesondere deshalb erfolgen, weil sie eine Überprüfung der sonstigen Voraussetzungen des Absatzes 2 oder des Bauvorhabens aus anderen Gründen für erforderlich hält. 2Darauf, dass die Gemeinde von ihrer Erklärungsmöglichkeit keinen Gebrauch macht, besteht kein Rechtsanspruch.
-(5) 1§ 66 bleibt unberührt. 2§ 68 Absatz 2 Satz 1, Absatz 4 Satz 1 und 2, § 72 Absatz 6 Nummer 2, Absatz 7 und 8 sind entsprechend anzuwenden.32
+(5) 1§ 66 bleibt unberührt. 2§ 68 Absatz 2 Satz 1, Absatz 4 Satz 1 und 2, § 72 Absatz 6 Nummer 2, Absatz 7 und 8 sind entsprechend anzuwenden.33
 Abschnitt 3
 Genehmigungsverfahren
 § 63
@@ -1454,7 +1452,7 @@ die Übereinstimmung mit den Vorschriften über die Zulässigkeit der baulichen 
 beantragte Abweichungen im Sinne des § 67 Absatz 1 und 2 Satz 2 sowie
 3.
 andere öffentlich-rechtliche Anforderungen, soweit wegen der Baugenehmigung eine Entscheidung nach anderen öffentlich-rechtlichen Vorschriften entfällt oder ersetzt wird.
-2§ 66 bleibt unberührt.33
+2§ 66 bleibt unberührt.34
 § 64
 Baugenehmigungsverfahren
 1Bei genehmigungsbedürftigen baulichen Anlagen, die nicht unter § 63 fallen, prüft die Bauaufsichtsbehörde
@@ -1490,7 +1488,7 @@ freistehende, eingeschossige Gebäude mit einer Brutto-Grundfläche bis zu 80 m�
 Änderungen an Gebäuden der Gebäudeklassen 1 und 2 soweit sie sich nicht auf die Änderung der Art der Nutzung beziehen sowie deren Erweiterung um nicht mehr als 80 m² und
 3.
 freistehende oder einseitig angebaute Garagen bis zu 100 m² Brutto-Grundfläche
-ist auch, wer Meisterin oder Meister des Maurer-, Betonbauer- oder des Zimmererhandwerks ist oder diesen nach § 7 Absatz 3, 7 oder 9 der Handwerksordnung gleichgestellt ist. 2Die Bauvorlageberechtigung nach Satz 1 entsteht sechs Jahre nach Erwerb der dort genannten Qualifikation. 3Nach Satz 1 bauvorlageberechtigt sind auch Personen, die in einem anderen Mitgliedstaat der Europäischen Union, einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz zur Erbringung von Entwurfsleistungen nach Satz 1 rechtmäßig niedergelassen sind, eine vergleichbare Berechtigung vorweisen können und diese Leistungen nur vorübergehend und gelegentlich im Freistaat Sachsen erbringen. 4Die Bauvorlageberechtigten nach den Sätzen 1 und 3 sind verpflichtet, sich jährlich im Bereich des öffentlichen Baurechts fortzubilden. 5Die Erfüllung der jährlichen Fortbildungspflicht haben die Bauvorlageberechtigten gegenüber der Ingenieurkammer Sachsen nachzuweisen. 6Sie haben sich ausreichend gegen Haftpflichtansprüche zu versichern, die aus ihrer eigenverantwortlichen Tätigkeit herrühren können. 7Es ist eine Nachhaftung des Versicherers für mindestens fünf Jahre nach Beendigung des Versicherungsvertrages zu vereinbaren. 8Die Mindestversicherungssumme beträgt für jeden Versicherungsfall 1,5 Millionen Euro für Personenschäden und 300 000 Euro für Sach- und Vermögensschäden. 9Als Jahreshöchstleistung für alle im Versicherungsjahr verursachten Schäden muss der dreifache Betrag der Mindestversicherungssumme veranschlagt sein.34
+ist auch, wer Meisterin oder Meister des Maurer-, Betonbauer- oder des Zimmererhandwerks ist oder diesen nach § 7 Absatz 3, 7 oder 9 der Handwerksordnung gleichgestellt ist. 2Die Bauvorlageberechtigung nach Satz 1 entsteht sechs Jahre nach Erwerb der dort genannten Qualifikation. 3Nach Satz 1 bauvorlageberechtigt sind auch Personen, die in einem anderen Mitgliedstaat der Europäischen Union, einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz zur Erbringung von Entwurfsleistungen nach Satz 1 rechtmäßig niedergelassen sind, eine vergleichbare Berechtigung vorweisen können und diese Leistungen nur vorübergehend und gelegentlich im Freistaat Sachsen erbringen. 4Die Bauvorlageberechtigten nach den Sätzen 1 und 3 sind verpflichtet, sich jährlich im Bereich des öffentlichen Baurechts fortzubilden. 5Die Erfüllung der jährlichen Fortbildungspflicht haben die Bauvorlageberechtigten gegenüber der Ingenieurkammer Sachsen nachzuweisen. 6Sie haben sich ausreichend gegen Haftpflichtansprüche zu versichern, die aus ihrer eigenverantwortlichen Tätigkeit herrühren können. 7Es ist eine Nachhaftung des Versicherers für mindestens fünf Jahre nach Beendigung des Versicherungsvertrages zu vereinbaren. 8Die Mindestversicherungssumme beträgt für jeden Versicherungsfall 1,5 Millionen Euro für Personenschäden und 300 000 Euro für Sach- und Vermögensschäden. 9Als Jahreshöchstleistung für alle im Versicherungsjahr verursachten Schäden muss der dreifache Betrag der Mindestversicherungssumme veranschlagt sein.35
 § 66
 Bautechnische Nachweise
 (1) 1Die Einhaltung der Anforderungen an die Standsicherheit, den Brand-, Schall-, und Erschütterungsschutz ist nach näherer Maßgabe der Verordnung aufgrund § 88 Absatz 3 nachzuweisen (bautechnische Nachweise). 2Dies gilt nicht für verfahrensfreie Bauvorhaben, einschließlich der Beseitigung von Anlagen, soweit nicht in diesem Gesetz oder in der Rechtsverordnung aufgrund § 88 Absatz 3 anderes bestimmt ist. 3Die Bauvorlageberechtigung nach § 65 Absatz 2 Nummer 1, 2 und 4 schließt die Berechtigung zur Erstellung der bautechnischen Nachweise ein, soweit nicht nachfolgend Abweichendes bestimmt ist.
@@ -1524,11 +1522,10 @@ Mittel- und Großgaragen im Sinne der Verordnung nach § 88 Absatz 1 Nummer 3 un
 3.
 Gebäuden der Gebäudeklasse 5,
 muss der Brandschutznachweis bauaufsichtlich geprüft sein.
-(4) 1Außer in den Fällen des Absatzes 3 werden bautechnische Nachweise nicht geprüft. 2§ 67 bleibt unberührt. 3Einer bauaufsichtlichen Prüfung bedarf es ferner nicht, soweit für das Bauvorhaben Standsicherheitsnachweise vorliegen, die von einem Prüfamt allgemein geprüft sind (Typenprüfung). 4Typenprüfungen anderer Länder gelten auch im Freistaat Sachsen.35
+(4) 1Außer in den Fällen des Absatzes 3 werden bautechnische Nachweise nicht geprüft. 2§ 67 bleibt unberührt. 3Einer bauaufsichtlichen Prüfung bedarf es ferner nicht, soweit für das Bauvorhaben Standsicherheitsnachweise vorliegen, die von einem Prüfamt allgemein geprüft sind (Typenprüfung). 4Typenprüfungen anderer Länder gelten auch im Freistaat Sachsen.36
 § 67
 Abweichungen
-(1) 1Die Bauaufsichtsbehörde soll Abweichungen von Anforderungen dieses Gesetzes und aufgrund dieses Gesetzes erlassener Vorschriften zulassen, wenn sie unter Berücksichtigung des Zwecks der jeweiligen Anforderung und unter Würdigung der öffentlich-rechtlich geschützten nachbarlichen Belange mit den öffentlichen Belangen, insbesondere den Anforderungen des § 3 Satz 1 vereinbar sind.
-2Dies gilt insbesondere für
+(1) 1Die Bauaufsichtsbehörde soll Abweichungen von Anforderungen dieses Gesetzes und aufgrund dieses Gesetzes erlassener Vorschriften zulassen, wenn sie unter Berücksichtigung des Zwecks der jeweiligen Anforderung und unter Würdigung der öffentlich-rechtlich geschützten nachbarlichen Belange mit den öffentlichen Belangen, insbesondere den Anforderungen des § 3 Satz 1 vereinbar sind. 2Dies gilt insbesondere für
 1.
 Vorhaben, die der Weiternutzung bestehender Gebäude dienen,
 2.
@@ -1537,7 +1534,7 @@ Vorhaben zur Energieeinsparung und Nutzung erneuerbarer Energien,
 Vorhaben zur Erprobung neuer Bau- und Wohnformen.
 3§ 88a Absatz 1 Satz 3 bleibt unberührt. 4Der Zulassung einer Abweichung bedarf es auch nicht, wenn bautechnische Nachweise bauaufsichtlich geprüft werden.
 (2) 1Die Zulassung von Abweichungen nach Absatz 1, von Ausnahmen und Befreiungen von den Festsetzungen eines Bebauungsplans oder einer sonstigen städtebaulichen Satzung oder von Regelungen der Baunutzungsverordnung in der Fassung der Bekanntmachung vom 21. November 2017 (BGBl. I S. 3786), die durch Artikel 2 des Gesetzes vom 14. Juni 2021 (BGBl. I S. 1802) geändert worden ist, in der jeweils geltenden Fassung, ist gesondert schriftlich zu beantragen; der Antrag ist zu begründen. 2Für Anlagen, die keiner Genehmigung bedürfen, sowie für Abweichungen von Vorschriften, die im Genehmigungsverfahren nicht geprüft werden, gilt Satz 1 entsprechend.
-(3) Über Abweichungen nach Absatz 1 Satz 1 von örtlichen Bauvorschriften sowie über Ausnahmen und Befreiungen nach Absatz 2 Satz 1 entscheidet bei verfahrensfreien Bauvorhaben die Gemeinde nach Maßgabe der Absätze 1 und 2.36
+(3) Über Abweichungen nach Absatz 1 Satz 1 von örtlichen Bauvorschriften sowie über Ausnahmen und Befreiungen nach Absatz 2 Satz 1 entscheidet bei verfahrensfreien Bauvorhaben die Gemeinde nach Maßgabe der Absätze 1 und 2.37
 § 68
 Bauantrag, Bauvorlagen
 (1) Der Bauantrag ist schriftlich bei der unteren Bauaufsichtsbehörde einzureichen.
@@ -1578,7 +1575,7 @@ eines oder mehrerer Gebäude, wenn dadurch dem Wohnen dienende Nutzungseinheiten
 baulicher Anlagen, die öffentlich zugänglich sind, wenn dadurch die gleichzeitige Nutzung durch mehr als 100 zusätzliche Besucher ermöglicht wird, und
 3.
 baulicher Anlagen, die nach Durchführung des Bauvorhabens Sonderbauten nach § 2 Absatz 4 Nummer 9 Buchstabe c, Nummer 10 bis 13, 15 und 16 sind,
-ist eine Öffentlichkeitsbeteiligung nach Artikel 15 der Richtlinie 2012/18/EU in Verbindung mit § 10 Absatz 3 Satz 1 bis 5, Absatz 4 Nummer 1, 2 und 4, Absatz 5 und 7 Satz 1 des Bundes-Immissionsschutzgesetzes durchzuführen, wenn sie innerhalb eines Achtungsabstandes eines Betriebsbereiches im Sinne des § 3 Absatz 5a des Bundes-Immissionsschutzgesetzes liegen. 2Haben mehr als 20 Personen Einwendungen erhoben, kann die Zustellung durch die öffentliche Bekanntmachung ersetzt werden, § 10 Absatz 8 des Bundes-Immissionsschutzgesetzes gilt entsprechend. 3Besteht für das Vorhaben eine Pflicht zur Durchführung einer Umweltverträglichkeitsprüfung, muss die Bekanntmachung des Vorhabens darüber hinaus den Anforderungen des § 19 Absatz 1 des Gesetzes über die Umweltverträglichkeitsprüfung entsprechen.37
+ist eine Öffentlichkeitsbeteiligung nach Artikel 15 der Richtlinie 2012/18/EU in Verbindung mit § 10 Absatz 3 Satz 1 bis 5, Absatz 4 Nummer 1, 2 und 4, Absatz 5 und 7 Satz 1 des Bundes-Immissionsschutzgesetzes durchzuführen, wenn sie innerhalb eines Achtungsabstandes eines Betriebsbereiches im Sinne des § 3 Absatz 5a des Bundes-Immissionsschutzgesetzes liegen. 2Haben mehr als 20 Personen Einwendungen erhoben, kann die Zustellung durch die öffentliche Bekanntmachung ersetzt werden, § 10 Absatz 8 des Bundes-Immissionsschutzgesetzes gilt entsprechend. 3Besteht für das Vorhaben eine Pflicht zur Durchführung einer Umweltverträglichkeitsprüfung, muss die Bekanntmachung des Vorhabens darüber hinaus den Anforderungen des § 19 Absatz 1 des Gesetzes über die Umweltverträglichkeitsprüfung entsprechen.38
 § 71
 Ersetzung des gemeindlichen Einvernehmens
 (1) Hat eine Gemeinde ihr nach § 14 Absatz 2 Satz 2, § 22 Absatz 5 Satz 1, § 36 Absatz 1 Satz 1 und 2 des Baugesetzbuches erforderliches Einvernehmen rechtswidrig versagt, ist das fehlende Einvernehmen nach Maßgabe der Absätze 2 bis 4 zu ersetzen.
@@ -1588,7 +1585,7 @@ Sächsischen Gemeindeordnung in der Fassung der Bekanntmachung vom 9. März 2018
 Sächsischen Gemeindeordnung finden nach Maßgabe der Absätze 1, 3 und 4 Anwendung.
 (3) 1Entscheidungen der Bauaufsichtsbehörde in Fällen des Absatzes 1 gelten im Hinblick auf das versagte Einvernehmen der Gemeinde zugleich als Ersatzvornahme im Sinne des § 116 der
 Sächsischen Gemeindeordnung. 2Sie sind insoweit zu begründen. 3Widerspruch und Anfechtungsklage haben auch insoweit keine aufschiebende Wirkung, als die Genehmigung als Ersatzvornahme gilt.
-(4) 1Die Gemeinde ist vor Erlass der Genehmigung anzuhören. 2Dabei ist ihr Gelegenheit zu geben, binnen angemessener Frist erneut über das gemeindliche Einvernehmen zu entscheiden.38
+(4) 1Die Gemeinde ist vor Erlass der Genehmigung anzuhören. 2Dabei ist ihr Gelegenheit zu geben, binnen angemessener Frist erneut über das gemeindliche Einvernehmen zu entscheiden.39
 § 72
 Baugenehmigung, Baubeginn
 (1) Die Baugenehmigung ist zu erteilen, wenn dem Bauvorhaben keine öffentlich-rechtlichen Vorschriften entgegenstehen, die im bauaufsichtlichen Genehmigungsverfahren zu prüfen sind.
@@ -1612,7 +1609,7 @@ Typengenehmigung
 (2) 1Die Typengenehmigung gilt fünf Jahre. 2Die Frist kann auf Antrag jeweils bis zu fünf Jahre verlängert werden. 3Sie kann auch rückwirkend verlängert werden, wenn der Antrag vor Fristablauf bei der obersten Bauaufsichtsbehörde eingegangen ist.
 (3) Typengenehmigungen anderer Bundesländer gelten auch im Freistaat Sachsen.
 (4) Die §§ 65 bis 67 Absatz 1 und 2 Satz 1, § 68 Absatz 1, 2 und 4 Satz 1 und 2 sowie § 69 Absatz 2 gelten entsprechend.
-(5) 1Eine Typengenehmigung entbindet nicht von der Verpflichtung, ein bauaufsichtliches Verfahren durchzuführen. 2Die in der Typengenehmigung entschiedenen Fragen sind von der Bauaufsichtsbehörde nicht mehr zu prüfen. 3Dies gilt entsprechend für die bautechnischen Nachweise nach § 66. 4Soweit es aufgrund örtlicher Verhältnisse im Einzelfall erforderlich ist, kann die Bauaufsichtsbehörde weitere Auflagen machen oder genehmigte Typen ausschließen.39
+(5) 1Eine Typengenehmigung entbindet nicht von der Verpflichtung, ein bauaufsichtliches Verfahren durchzuführen. 2Die in der Typengenehmigung entschiedenen Fragen sind von der Bauaufsichtsbehörde nicht mehr zu prüfen. 3Dies gilt entsprechend für die bautechnischen Nachweise nach § 66. 4Soweit es aufgrund örtlicher Verhältnisse im Einzelfall erforderlich ist, kann die Bauaufsichtsbehörde weitere Auflagen machen oder genehmigte Typen ausschließen.40
 § 73
 Geltungsdauer der Genehmigung
 (1) Die Baugenehmigung und die Teilbaugenehmigung erlöschen, wenn innerhalb von drei Jahren nach ihrer Erteilung mit der Ausführung des Bauvorhabens nicht begonnen oder die Bauausführung länger als zwei Jahre unterbrochen worden ist; die Einlegung eines Rechtsbehelfs eines Dritten hemmt den Lauf der Frist bis zur Unanfechtbarkeit der Genehmigung.
@@ -1643,7 +1640,7 @@ aufblasbare Spielgeräte mit einer Höhe des betretbaren Bereichs von bis zu 5 m
 (6) 1Fliegende Bauten, die nach Absatz 2 Satz 1 einer Ausführungsgenehmigung bedürfen, dürfen unbeschadet anderer Vorschriften nur in Gebrauch genommen werden, wenn ihre Aufstellung der Bauaufsichtsbehörde des Aufstellungsortes unter Vorlage des Prüfbuches angezeigt ist. 2Die Bauaufsichtsbehörde kann die Inbetriebnahme dieser Fliegenden Bauten von einer Gebrauchsabnahme abhängig machen. 3Das Ergebnis der Abnahme ist in das Prüfbuch einzutragen. 4In der Ausführungsgenehmigung kann bestimmt werden, dass Anzeigen nach Satz 1 nicht erforderlich sind, wenn eine Gefährdung im Sinne des § 3 Satz 1 nicht zu erwarten ist.
 (7) 1Die für die Erteilung der Gebrauchsabnahme zuständige Bauaufsichtsbehörde kann Auflagen machen oder die Aufstellung oder den Gebrauch Fliegender Bauten untersagen, soweit dies nach den örtlichen Verhältnissen oder zur Abwehr von Gefahren erforderlich ist, insbesondere weil die Betriebssicherheit oder Standsicherheit nicht oder nicht mehr gewährleistet ist oder weil von der Ausführungsgenehmigung abgewichen wird. 2Wird die Aufstellung oder der Gebrauch untersagt, ist dies in das Prüfbuch einzutragen. 3Die ausstellende Stelle ist zu benachrichtigen, das Prüfbuch ist einzuziehen und der ausstellenden Stelle zuzuleiten, wenn die Herstellung ordnungsgemäßer Zustände innerhalb angemessener Frist nicht zu erwarten ist.
 (8) 1Bei Fliegenden Bauten, die von Besuchern betreten und längere Zeit an einem Aufstellungsort betrieben werden, kann die für die Gebrauchsabnahme zuständige Bauaufsichtsbehörde aus Gründen der Sicherheit Nachabnahmen durchführen. 2Das Ergebnis der Nachabnahme ist in das Prüfbuch einzutragen.
-(9) § 68 Absatz 1, 2 und 4, § 81 Absatz 1 und 4 gelten entsprechend.40
+(9) § 68 Absatz 1, 2 und 4, § 81 Absatz 1 und 4 gelten entsprechend.41
 § 77
 Bauaufsichtliche Zustimmung
 (1) 1Nicht verfahrensfreie Bauvorhaben bedürfen keiner Genehmigung, Genehmigungsfreistellung und Bauüberwachung, wenn
@@ -1665,7 +1662,7 @@ Abschnitt 4
 Bauaufsichtliche Maßnahmen
 § 78
 Verbot unrechtmäßig gekennzeichneter Bauprodukte
-Sind Bauprodukte entgegen § 21 mit dem Ü-Zeichen gekennzeichnet, kann die Bauaufsichtsbehörde die Verwendung dieser Bauprodukte untersagen und deren Kennzeichnung entwerten oder beseitigen lassen.41
+Sind Bauprodukte entgegen § 21 mit dem Ü-Zeichen gekennzeichnet, kann die Bauaufsichtsbehörde die Verwendung dieser Bauprodukte untersagen und deren Kennzeichnung entwerten oder beseitigen lassen.42
 § 79
 Einstellung von Arbeiten
 (1) 1Werden Anlagen im Widerspruch zu öffentlich-rechtlichen Vorschriften errichtet, geändert oder beseitigt, kann die Bauaufsichtsbehörde die Einstellung der Arbeiten anordnen. 2Dies gilt auch dann, wenn
@@ -1681,7 +1678,7 @@ eines genehmigungsfreigestellten Bauvorhabens von den eingereichten Unterlagen a
 Bauprodukte verwendet werden, die entgegen der Verordnung (EU) Nr. 305/2011 keine CE-Kennzeichnung oder entgegen § 21 Absatz 3 kein Ü-Zeichen tragen, und
 4.
 Bauprodukte verwendet werden, die unberechtigt mit der CE-Kennzeichnung oder dem Ü-Zeichen (§ 21 Absatz 3) gekennzeichnet sind.
-(2) Werden unzulässige Arbeiten trotz einer schriftlich oder mündlich verfügten Einstellung fortgesetzt, kann die Bauaufsichtsbehörde die Baustelle versiegeln oder die an der Baustelle vorhandenen Bauprodukte, Geräte, Maschinen und Bauhilfsmittel in amtlichen Gewahrsam bringen.42
+(2) Werden unzulässige Arbeiten trotz einer schriftlich oder mündlich verfügten Einstellung fortgesetzt, kann die Bauaufsichtsbehörde die Baustelle versiegeln oder die an der Baustelle vorhandenen Bauprodukte, Geräte, Maschinen und Bauhilfsmittel in amtlichen Gewahrsam bringen.43
 § 80
 Beseitigung von Anlagen, Nutzungsuntersagung
 1Werden Anlagen im Widerspruch zu öffentlich-rechtlichen Vorschriften errichtet oder geändert, kann die Bauaufsichtsbehörde die teilweise oder vollständige Beseitigung der Anlagen anordnen, wenn nicht auf andere Weise rechtmäßige Zustände hergestellt werden können. 2Werden Anlagen im Widerspruch zu öffentlich-rechtlichen Vorschriften genutzt, kann diese Nutzung untersagt werden.
@@ -1698,12 +1695,12 @@ nach § 66 Absatz 3 Satz 3 hinsichtlich des von ihr bauaufsichtlich geprüften B
 2Bei Gebäuden der Gebäudeklasse 4, ausgenommen Sonderbauten sowie Mittel- und Großgaragen im Sinne der Verordnung nach § 88 Absatz 1 Nummer 3, ist die mit dem Brandschutznachweis übereinstimmende Bauausführung vom Nachweisersteller oder einem anderen Nachweisberechtigten im Sinne des § 66 Absatz 2 Satz 4 oder von einer als Prüfingenieur für Brandschutz anerkannten Person zu bestätigen. 3Bei nach § 72a genehmigten baulichen Anlagen oder Teilen derselben gelten die Sätze 1 und 2 entsprechend.
 (3) Im Rahmen der Bauüberwachung können Proben von Bauprodukten, soweit erforderlich, auch aus fertigen Bauteilen zu Prüfzwecken entnommen werden.
 (4) Im Rahmen der Bauüberwachung ist jederzeit Einblick in die Genehmigungen, Zulassungen, Prüfzeugnisse, Übereinstimmungszertifikate, Zeugnisse und Aufzeichnungen über die Prüfungen von Bauprodukten, in die CE-Kennzeichnungen und Leistungserklärungen nach der Verordnung (EU) Nr. 305/2011 sowie in die Bautagebücher und andere vorgeschriebene Aufzeichnungen zu gewähren.
-(5) Die Bauaufsichtsbehörde soll, soweit sie im Rahmen der Bauüberwachung Erkenntnisse über systematische Rechtsverstöße gegen die Verordnung (EU) Nr. 305/2011 erlangt, diese der für die Marktüberwachung zuständigen Stelle mitteilen.43
+(5) Die Bauaufsichtsbehörde soll, soweit sie im Rahmen der Bauüberwachung Erkenntnisse über systematische Rechtsverstöße gegen die Verordnung (EU) Nr. 305/2011 erlangt, diese der für die Marktüberwachung zuständigen Stelle mitteilen.44
 § 82
 Bauzustandsanzeigen, Aufnahme der Nutzung
 (1) 1Die Bauaufsichtsbehörde kann verlangen, dass ihr Beginn und Beendigung bestimmter Bauarbeiten angezeigt werden. 2Die Bauarbeiten dürfen erst fortgesetzt werden, wenn die Bauaufsichtsbehörde der Fortführung der Bauarbeiten zugestimmt hat.
 (2) 1Der Bauherr hat die beabsichtigte Aufnahme der Nutzung einer nicht verfahrensfreien baulichen Anlage mindestens zwei Wochen vorher der Bauaufsichtsbehörde anzuzeigen. 2In den Fällen des § 81 Absatz 2 Satz 2, auch in Verbindung mit Satz 3, ist die jeweilige Bestätigung mit der Anzeige vorzulegen.
-(3) 1Eine bauliche Anlage darf erst benutzt werden, wenn sie selbst, Zufahrtswege, Wasserversorgungs- und Abwasserentsorgungs- sowie Gemeinschaftsanlagen in dem erforderlichen Umfang sicher benutzbar sind, nicht jedoch vor dem in Absatz 2 bezeichneten Zeitpunkt. 2Feuerstätten dürfen erst in Betrieb genommen werden, wenn der bevollmächtigte Bezirksschornsteinfeger die Tauglichkeit und die sichere Benutzbarkeit der Abgasanlagen bescheinigt hat. 3Verbrennungsmotoren und Blockheizkraftwerke dürfen erst dann in Betrieb genommen werden, wenn er die Tauglichkeit und sichere Benutzbarkeit der Leitungen zur Abführung von Verbrennungsgasen bescheinigt hat.44
+(3) 1Eine bauliche Anlage darf erst benutzt werden, wenn sie selbst, Zufahrtswege, Wasserversorgungs- und Abwasserentsorgungs- sowie Gemeinschaftsanlagen in dem erforderlichen Umfang sicher benutzbar sind, nicht jedoch vor dem in Absatz 2 bezeichneten Zeitpunkt. 2Feuerstätten dürfen erst in Betrieb genommen werden, wenn der bevollmächtigte Bezirksschornsteinfeger die Tauglichkeit und die sichere Benutzbarkeit der Abgasanlagen bescheinigt hat. 3Verbrennungsmotoren und Blockheizkraftwerke dürfen erst dann in Betrieb genommen werden, wenn er die Tauglichkeit und sichere Benutzbarkeit der Leitungen zur Abführung von Verbrennungsgasen bescheinigt hat.45
 Abschnitt 6
 Baulasten
 § 83
@@ -1716,7 +1713,7 @@ Baulasten, Baulastenverzeichnis
 andere baurechtliche Verpflichtungen des Grundstückseigentümers zu einem sein Grundstück betreffendes Tun, Dulden oder Unterlassen und
 2.
 Auflagen, Bedingungen, Befristungen und Widerrufsvorbehalte.
-(5) Wer ein berechtigtes Interesse darlegt, kann in das Baulastenverzeichnis Einsicht nehmen oder sich einen Auszug erstellen lassen.45
+(5) Wer ein berechtigtes Interesse darlegt, kann in das Baulastenverzeichnis Einsicht nehmen oder sich einen Auszug erstellen lassen.46
 Teil 6
 Ausführungsbestimmungen zum Baugesetzbuch
 § 84
@@ -1743,7 +1740,7 @@ die Gemeinde, auf deren Gebiet das Vorhaben geplant ist, sowie
 2.
 die Gemeinde, auf deren Gebiet Wohngebäude mit einem Abstand von weniger als 1 000 m zum Vorhaben stehen,
 dem geringeren Abstand zustimmt. 2Die Zustimmung der Gemeinde erfolgt jeweils durch Beschluss des Gemeinderates im Einvernehmen mit den Ortschaftsräten der Ortschaften, auf deren Gebiet das Vorhaben geplant ist, sowie mit den Ortschaftsräten der Ortschaften auf deren Gebiet Wohngebäude mit einem Abstand von weniger als 1 000 m zum Vorhaben stehen. 3Beschlüsse nach Satz 2 sind öffentlich bekanntzumachen. 4Die kommunalverfassungsrechtlichen Vorschriften über die Durchführung von Bürgerbegehren und Bürgerentscheiden bleiben unberührt.
-(6) Absatz 2 findet keine Anwendung auf Regionalpläne und Bauleitpläne, die vor dem 8. Juni 2022 beschlossen wurden, sowie auf Flächen in Windenergiegebieten gemäß § 2 Nummer 1 des Windenergieflächenbedarfsgesetzes vom 20. Juli 2022 (BGBl. I S. 1353).46
+(6) Absatz 2 findet keine Anwendung auf Regionalpläne und Bauleitpläne, die vor dem 8. Juni 2022 beschlossen wurden, sowie auf Flächen in Windenergiegebieten gemäß § 2 Nummer 1 des Windenergieflächenbedarfsgesetzes vom 20. Juli 2022 (BGBl. I S. 1353).47
 § 85
 Zuständigkeitsregelungen für Aufgaben
 nach dem Baugesetzbuch
@@ -1751,7 +1748,7 @@ nach dem Baugesetzbuch
 (2) 1Die Aufgaben der höheren Verwaltungsbehörde nach § 6 Absatz 1 und 3 des Baugesetzbuches werden für Flächennutzungspläne von Gemeinden, die der Rechtsaufsicht des Landratsamtes unterstehen, dem Landkreis übertragen. 2Dasselbe gilt für Flächennutzungspläne von Verwaltungsverbänden und anderen Körperschaften des öffentlichen Rechts, die der Rechtsaufsicht des Landratsamtes unterstehen. 3Unterliegen die Planungsbereiche gemeinsamer Flächennutzungspläne (§ 204 des Baugesetzbuches) oder Flächennutzungspläne und Satzungen eines Planungsverbandes (§ 205 des Baugesetzbuches) der Zuständigkeit verschiedener Landkreise, ist die Landesdirektion Sachsen für die Entscheidung im Genehmigungs- und Zustimmungsverfahren zuständig.
 (3) Zuständige Behörde für die Erteilung der Zustimmung zur Beschränkung der Geltungsdauer der Kosten- und Finanzierungsübersicht gemäß § 149 Absatz 4 des Baugesetzbuches ist die Landesdirektion Sachsen.
 (4) Für die Aufgaben nach den Absätzen 1 und 2 findet § 58 Absatz 1 und 5 entsprechende Anwendung.
-(5) Der Freistaat Sachsen gewährt den Landkreisen für die nach den Absätzen 1 und 2 übertragenen Aufgaben einen Mehrbelastungsausgleich von 0,53 Euro jährlich je Einwohner.47
+(5) Der Freistaat Sachsen gewährt den Landkreisen für die nach den Absätzen 1 und 2 übertragenen Aufgaben einen Mehrbelastungsausgleich von 0,53 Euro jährlich je Einwohner.48
 § 86
 Bildung eines Oberen Gutachterausschusses, Aufsicht über die Gutachterausschüsse und den Oberen Gutachterausschuss
 (1) Für den Bereich des Freistaates Sachsen wird gemäß § 198 Absatz 1 des Baugesetzbuches ein Oberer Gutachterausschuss gebildet.
@@ -1763,7 +1760,7 @@ das Staatsministerium für Regionalentwicklung als oberste Rechtsaufsichtsbehör
 (3) Die Rechtsaufsicht über den Oberen Gutachterausschuss führt das Sächsische Staatsministerium für Regionalentwicklung.
 (4) 1Die Aufsichtsbehörden prüfen die Einhaltung der Rechtsvorschriften bei der Aufgabenwahrnehmung der Gutachterausschüsse und des Oberen Gutachterausschusses, die Einhaltung der den Gutachtern auferlegten Pflichten sowie die Geschäftsführung der Gutachterausschüsse und des Oberen Gutachterausschusses und ihrer Geschäftsstellen. 2Die §§ 111 und 113 bis 116 der
 Sächsischen Gemeindeordnung gelten entsprechend.
-(5) Vor Erhebung einer verwaltungsgerichtlichen Klage gegen die Entscheidung des Gutachterausschusses oder des Oberen Gutachterausschusses bedarf es keiner Nachprüfung in einem Vorverfahren.48
+(5) Vor Erhebung einer verwaltungsgerichtlichen Klage gegen die Entscheidung des Gutachterausschusses oder des Oberen Gutachterausschusses bedarf es keiner Nachprüfung in einem Vorverfahren.49
 Teil 7
 Ordnungswidrigkeiten, Rechtsvorschriften, Übergangsvorschriften
 § 87
@@ -1802,7 +1799,7 @@ als Prüfingenieur unrichtige Prüfberichte erstellt oder
 3.
 als Tragwerksplaner unrichtige Angaben zur Prüfpflicht nach § 66 Absatz 3 Satz 2 macht.
 (3) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu 500 000 Euro geahndet werden.
-(4) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist in den Fällen des Absatzes 1 Satz 1 Nummer 8 bis 10 die oberste Bauaufsichtsbehörde, in den übrigen Fällen die untere Bauaufsichtsbehörde.49
+(4) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist in den Fällen des Absatzes 1 Satz 1 Nummer 8 bis 10 die oberste Bauaufsichtsbehörde, in den übrigen Fällen die untere Bauaufsichtsbehörde.50
 § 88
 Rechtsvorschriften
 (1) Zur Verwirklichung der in § 3 Satz 1, § 16a Absatz 1 und § 16b Absatz 1 bezeichneten Anforderungen wird die oberste Bauaufsichtsbehörde ermächtigt, durch Rechtsverordnung Vorschriften zu erlassen über
@@ -1901,7 +1898,7 @@ Wiederholungsmöglichkeiten;
 die mündliche Prüfung gilt als bestanden, wenn die Fragen zu Teilgebieten des Brandschutzes zu insgesamt mindestens 80 Prozent fehlerfrei oder vertretbar begründet beantwortet wurden;
 4.
 die Festlegung von Kriterien für die Prüfung der Gleichwertigkeit externer Prüfungsnachweise.
-2Die Satzungen nach Satz 1 bedürfen der Genehmigung der Aufsichtsbehörde.50
+2Die Satzungen nach Satz 1 bedürfen der Genehmigung der Aufsichtsbehörde.51
 § 88a
 Technische Baubestimmungen
 (1) 1Die Anforderungen nach § 3 können durch Technische Baubestimmungen konkretisiert werden. 2Die Technischen Baubestimmungen sind zu beachten. 3Von den in den Technischen Baubestimmungen enthaltenen Planungs-, Bemessungs- und Ausführungsregelungen kann abgewichen werden, wenn mit einer anderen Lösung in gleichem Maße die Anforderungen erfüllt werden und die Technischen Baubestimmungen eine Abweichung nicht ausdrücklich ausschließen. 4§ 16a Absatz 2, § 17 Absatz 1 und § 67 Absatz 1 bleiben unberührt.
@@ -1932,7 +1929,7 @@ die Voraussetzungen zur Abgabe der Übereinstimmungserklärung für ein Bauprodu
 die Art, den Inhalt und die Form technischer Dokumentation.
 (3) Die Technischen Baubestimmungen sollen nach den Grundanforderungen gemäß Anhang I der Verordnung (EU) Nr. 305/2011 gegliedert sein.
 (4) Die Technischen Baubestimmungen enthalten die in § 17 Absatz 3 genannte Liste.
-(5) 1Die oberste Bauaufsichtsbehörde macht nach Anhörung der beteiligten Kreise zur Durchführung dieses Gesetzes und der aufgrund dieses Gesetzes erlassenen Rechtsverordnungen die Technischen Baubestimmungen nach Absatz 1 als Verwaltungsvorschrift bekannt. 2Soweit diese Technischen Baubestimmungen einem vom Deutschen Institut für Bautechnik im Einvernehmen mit den obersten Bauaufsichtsbehörden der Länder veröffentlichten Muster einer Verwaltungsvorschrift über Technische Baubestimmungen entsprechen und zu diesem Muster bereits eine Anhörung der beteiligten Kreise durch das Deutsche Institut für Bautechnik erfolgt ist, kann eine Anhörung nach Satz 1 entfallen. 3Bei der Bekanntmachung kann hinsichtlich ihres Inhalts auf die Fundstelle verwiesen werden.51
+(5) 1Die oberste Bauaufsichtsbehörde macht nach Anhörung der beteiligten Kreise zur Durchführung dieses Gesetzes und der aufgrund dieses Gesetzes erlassenen Rechtsverordnungen die Technischen Baubestimmungen nach Absatz 1 als Verwaltungsvorschrift bekannt. 2Soweit diese Technischen Baubestimmungen einem vom Deutschen Institut für Bautechnik im Einvernehmen mit den obersten Bauaufsichtsbehörden der Länder veröffentlichten Muster einer Verwaltungsvorschrift über Technische Baubestimmungen entsprechen und zu diesem Muster bereits eine Anhörung der beteiligten Kreise durch das Deutsche Institut für Bautechnik erfolgt ist, kann eine Anhörung nach Satz 1 entfallen. 3Bei der Bekanntmachung kann hinsichtlich ihres Inhalts auf die Fundstelle verwiesen werden.52
 § 89
 Örtliche Bauvorschriften
 (1) Die Gemeinden können durch Satzung örtliche Bauvorschriften erlassen über
@@ -1951,7 +1948,7 @@ von § 6 abweichende Maße der Abstandsflächentiefe, soweit dies zur Gestaltung
 7.
 die Begrünung baulicher Anlagen.
 (2) 1Örtliche Bauvorschriften können auch durch Bebauungsplan oder, soweit das Baugesetzbuch dies vorsieht, durch andere Satzungen nach den Vorschriften des Baugesetzbuches erlassen werden. 2Werden die örtlichen Bauvorschriften durch Bebauungsplan oder durch eine sonstige städtebauliche Satzung nach dem Baugesetzbuch erlassen, sind die §§ 1 bis 4c, 8 bis 10a, 13 bis 18, 30, 31, 33, 36 und 214 bis 215 des Baugesetzbuches entsprechend anzuwenden.
-(3) 1Anforderungen nach den Absätzen 1 und 2 können innerhalb der örtlichen Bauvorschrift auch in Form zeichnerischer Darstellungen gestellt werden. 2Ihre Bekanntgabe kann dadurch ersetzt werden, dass dieser Teil der örtlichen Bauvorschrift bei der Gemeinde zur Einsicht ausgelegt wird. 3Hierauf ist in den örtlichen Bauvorschriften hinzuweisen.52
+(3) 1Anforderungen nach den Absätzen 1 und 2 können innerhalb der örtlichen Bauvorschrift auch in Form zeichnerischer Darstellungen gestellt werden. 2Ihre Bekanntgabe kann dadurch ersetzt werden, dass dieser Teil der örtlichen Bauvorschrift bei der Gemeinde zur Einsicht ausgelegt wird. 3Hierauf ist in den örtlichen Bauvorschriften hinzuweisen.53
 § 90
 Übergangsvorschriften
 (1) 1Vor In-Kraft-Treten dieses Gesetzes eingeleitete Verfahren sind nach dem bisherigen Verfahrensvorschriften weiterzuführen. 2Hiervon ausgenommen sind Bauvorhaben, die keinem Verfahren mehr unterliegen. 3Die materiellen Vorschriften, die durch dieses Gesetz geändert werden und den Bauherrn begünstigen, sind auch auf die vor In-Kraft-Treten dieses Gesetzes eingeleiteten Verfahren anzuwenden.
@@ -1960,7 +1957,7 @@ die Begrünung baulicher Anlagen.
 (4) 1Die Verwendung des Ü-Zeichens auf Bauprodukten, die die CE-Kennzeichnung aufgrund der Verordnung (EU) Nr. 305/2011 tragen, ist ab dem 25. November 2017 nicht mehr zulässig. 2Sind bereits in Verkehr gebrachte Bauprodukte, die die CE-Kennzeichnung aufgrund der Verordnung (EU) Nr. 305/2011 tragen, mit dem Ü-Zeichen gekennzeichnet, verliert das Ü-Zeichen ab dem 25. November 2017 seine Gültigkeit.
 (5) Bis zum 24. November 2017 für Bauarten erteilte allgemeine bauaufsichtliche Zulassungen und Zustimmungen im Einzelfall gelten als Bauartgenehmigung fort.
 (6) 1Bestehende Anerkennungen als Prüf-, Überwachungs- und Zertifizierungsstellen bleiben in dem bis zum 24. November 2017 geregelten Umfang wirksam. 2Vor dem 25. November 2017 gestellte Anträge gelten als Anträge nach diesem
-Gesetz.53
+Gesetz.54
 1
 Dieses Gesetz dient der Umsetzung der Richtlinie 2006/123/EG des Europäischen Parlaments und des Rates vom 12. Dezember 2006 über die Dienstleistungen im Binnenmarkt (ABl. L 376 vom 27.12.2006, S. 36) und der Richtlinie 2012/18/EU des europäischen Parlaments und des Rates vom 4. Juli 2012 zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG des Rates (ABl. L 197 vom 24.7.2012, S. 1)
 2
@@ -2037,68 +2034,70 @@ Gesetz vom 27. Oktober 2017 (SächsGVBl. S. 588)
 § 55 geändert durch
 Gesetz vom 27. Oktober 2017 (SächsGVBl. S. 588)
 29
-§ 57 geändert durch Artikel 6 der Verordnung vom 12. April 2021 (SächsGVBl. S. 517)
+siehe Bek. vom 7. Dezember 2026 (SächsGVBl. S. 429)
 30
+§ 57 geändert durch Artikel 6 der Verordnung vom 12. April 2021 (SächsGVBl. S. 517)
+31
 § 60 geändert durch
 Gesetz vom 27. Oktober 2017 (SächsGVBl. S. 588) und durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366)
-31
-§ 61 geändert durch Artikel 2 des Gesetzes vom 11. Dezember 2018 (SächsGVBl. S. 706), durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366) und durch Artikel 1 des Gesetzes vom 1. März 2024 (SächsGVBl. S. 169)
 32
+§ 61 geändert durch Artikel 2 des Gesetzes vom 11. Dezember 2018 (SächsGVBl. S. 706), durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366) und durch Artikel 1 des Gesetzes vom 1. März 2024 (SächsGVBl. S. 169)
+33
 § 62 geändert durch
 Gesetz vom 27. Oktober 2017 (SächsGVBl. S. 588), durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366) und durch Artikel 1 des Gesetzes vom 1. März 2024 (SächsGVBl. S. 169)
-33
+34
 § 63 geändert durch
 Gesetz vom 27. Oktober 2017 (SächsGVBl. S. 588)
-34
+35
 § 65 geändert durch
 Artikel 3 des Gesetzes vom 10. Februar 2017 (SächsGVBl. S. 50, 79), durch Artikel 2 des Gesetzes vom 11. Dezember 2018 (SächsGVBl. S. 706), durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366) und durch Artikel 1 des Gesetzes vom 1. März 2024 (SächsGVBl. S. 169)
-35
-§ 66 geändert durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366) und durch Artikel 1 des Gesetzes vom 1. März 2024 (SächsGVBl. S. 169)
 36
+§ 66 geändert durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366) und durch Artikel 1 des Gesetzes vom 1. März 2024 (SächsGVBl. S. 169)
+37
 § 67 geändert durch
 Gesetz vom 27. Oktober 2017 (SächsGVBl. S. 588), durch Artikel 2 des Gesetzes vom 11. Dezember 2018 (SächsGVBl. S. 706), durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366) und durch Artikel 1 des Gesetzes vom 1. März 2024 (SächsGVBl. S. 169)
-37
-§ 70 geändert durch Artikel 2 des Gesetzes vom 11. Dezember 2018 (SächsGVBl. S. 706)
 38
+§ 70 geändert durch Artikel 2 des Gesetzes vom 11. Dezember 2018 (SächsGVBl. S. 706)
+39
 § 71 geändert durch
 Gesetz vom 27. Oktober 2017 (SächsGVBl. S. 588) und durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366)
-39
-§ 72a eingefügt durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366)
 40
+§ 72a eingefügt durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366)
+41
 § 76 geändert durch
 Gesetz vom 27. Oktober 2017 (SächsGVBl. S. 588) und durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366)
-41
+42
 § 78 geändert durch
 Gesetz vom 27. Oktober 2017 (SächsGVBl. S. 588)
-42
+43
 § 79 geändert durch
 Gesetz vom 27. Oktober 2017 (SächsGVBl. S. 588)
-43
+44
 § 81 geändert durch
 Gesetz vom 27. Oktober 2017 (SächsGVBl. S. 588) und durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366)
-44
-§ 82 geändert durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366)
 45
-§ 83 geändert durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366)
+§ 82 geändert durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366)
 46
-§ 84 neu gefasst durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366) und geändert durch Artikel 24 des Gesetzes vom 20. Dezember 2022 (SächsGVBl. S. 705)
+§ 83 geändert durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366)
 47
-§ 85 geändert durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366)
+§ 84 neu gefasst durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366) und geändert durch Artikel 24 des Gesetzes vom 20. Dezember 2022 (SächsGVBl. S. 705)
 48
-§ 86 geändert durch Artikel 6 der Verordnung vom 12. April 2021 (SächsGVBl. S. 517)
+§ 85 geändert durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366)
 49
+§ 86 geändert durch Artikel 6 der Verordnung vom 12. April 2021 (SächsGVBl. S. 517)
+50
 § 87 geändert durch
 Gesetz vom 27. Oktober 2017 (SächsGVBl. S. 588) und durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366)
-50
+51
 § 88 geändert durch
 Artikel 3 des Gesetzes vom 10. Februar 2017 (SächsGVBl. S. 50, 79), durch
 Gesetz vom 27. Oktober 2017 (SächsGVBl. S. 588), durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366) und durch Artikel 1 des Gesetzes vom 1. März 2024 (SächsGVBl. S. 169)
-51
+52
 § 88a eingefügt durch
 Gesetz vom 27. Oktober 2017 (SächsGVBl. S. 588) und geändert durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366)
-52
-§ 89 geändert durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366)
 53
+§ 89 geändert durch Gesetz vom 1. Juni 2022 (SächsGVBl. S. 366)
+54
 § 90 geändert durch
 Gesetz vom 27. Oktober 2017 (SächsGVBl. S. 588)
 Verweis auf Bundesgesetze
@@ -2107,6 +2106,7 @@ SächsGVBl. 2016 Nr. 6, S. 186
 Fsn-Nr.: 421-1/3
 Gültigkeitszeitraum
 Fassung gültig ab: 19. März 2024
+Fassung gültig bis: 22. Dezember 2026
 Drucken/Speichern
 HTML-Gesamtansicht
 Vorschrift als PDF
@@ -2150,5 +2150,5 @@ SV SAXONIA Verlag GmbH
 Quelle: REVOSax
 https://www.revosax.sachsen.de/vorschrift/1779
 Stand vom
-21.12.2026
+22.12.2026
 Herausgeber: Sächsische Staatskanzlei https://www.sk.sachsen.de/
