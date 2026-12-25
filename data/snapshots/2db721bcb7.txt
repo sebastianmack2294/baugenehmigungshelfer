@@ -74,7 +74,8 @@ Dieses Dokument in der Version zu einem bestimmten Stichtag öffnen:
 Pflichtfeld
 *
 Clear calendar
-ab 01.07.2025 (aktuelle Fassung)
+ab 17.12.2026 (aktuelle Fassung)
+01.07.2025 - 16.12.2026 (alte Fassung)
 01.07.2024 - 30.06.2025 (alte Fassung)
 28.06.2023 - 30.06.2024 (alte Fassung)
 01.01.2022 - 27.06.2023 (alte Fassung)
