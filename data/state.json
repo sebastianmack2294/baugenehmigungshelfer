@@ -6,7 +6,7 @@
     "diff": "--- alt\n+++ neu\n@@ -7,3 +7,2 @@\n Hauptmenü\n-Suche\n Bauvorhaben planen\n@@ -22,3 +21,2 @@\n Mobiles Menü\n-Suche\n Bauvorhaben planen\n@@ -41,5 +39,3 @@\n Rechtsgrundlage § 6 Absatz 8 Satz 1 Nummer 1 und Satz 3 BauO NRW 2018\n-Inhalte\n-Im Überblick\n-Fußbereich Sitemap\n+Inhalte Im Überblick\n Themenschwerpunkte"
    }
   ],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "fehler",
   "hash": "5f73652a5e7a0939494e95923e5794463f25ca1fdaaf9097f52a26a81597a554",
   "first_seen": "2026-10-28T09:37+01:00",
@@ -15,39 +15,39 @@
  },
  "https://bravors.brandenburg.de/gesetze/bbgbo_2016#6": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "unverändert",
   "hash": "540a802b21e970bc8b89d48388e055b057270356091307d05f652e7ff17df352",
   "first_seen": "2026-10-28T09:37+01:00"
  },
  "https://bravors.brandenburg.de/gesetze/bbgbo_2016#64": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "unverändert",
   "hash": "540a802b21e970bc8b89d48388e055b057270356091307d05f652e7ff17df352",
   "first_seen": "2026-10-28T09:37+01:00"
  },
  "https://gesetze.berlin.de/perma?j=BauO_BE": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "fehler",
   "error": "<urlopen error timed out>"
  },
  "https://landesrecht.rlp.de/bsrp/document/jlr-BauORPrahmen": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "fehler",
   "error": "<urlopen error timed out>"
  },
  "https://landesrecht.thueringen.de/bsth/document/jlr-BauOTH2024rahmen": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "fehler",
   "error": "<urlopen error timed out>"
  },
  "https://recht.nrw.de/lrgv/gesetz/01092026-landesbauordnung-2018-bauo-nrw-2018/?suchbegriff=garagen#ss-62-verfahrensfreie-bauvorhaben-beseitigung-von-anlagen": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "fehler",
   "hash": "82d2c28e19a8537d5d408e9364e2161eb403701d5dc13330c55d219738ad64f4",
   "first_seen": "2026-10-28T09:37+01:00",
@@ -55,7 +55,7 @@
  },
  "https://recht.saarland.de/bssl/document/jlr-BauOSL2004rahmen": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "fehler",
   "error": "<urlopen error timed out>"
  },
@@ -66,8 +66,8 @@
     "diff": "--- alt\n+++ neu\n@@ -76,3 +76,4 @@\n Clear calendar\n-ab 01.07.2025 (aktuelle Fassung)\n+ab 17.12.2026 (aktuelle Fassung)\n+01.07.2025 - 16.12.2026 (alte Fassung)\n 01.07.2024 - 30.06.2025 (alte Fassung)"
    }
   ],
-  "last_checked": "2026-12-25T12:52+01:00",
-  "status": "geändert",
+  "last_checked": "2026-12-26T12:22+01:00",
+  "status": "unverändert",
   "hash": "dd09e7e2fa8ffe5522d58fa4bcd49d531d99600fd2f711835477dbb7f3847431",
   "first_seen": "2026-10-28T09:37+01:00",
   "last_changed": "2026-12-25T12:52+01:00"
@@ -79,41 +79,41 @@
     "diff": "--- alt\n+++ neu\n@@ -236,4 +236,4 @@\n In Rechtsvorschriften (8)\n+Anhang NBauO, Verfahrensfreie Baumaßnahmen\n § 86 NBauO, Übergangsvorschriften\n-Anhang NBauO, Verfahrensfreie Baumaßnahmen\n § 63 NBauO, Vereinfachtes Baugenehmigungsverfahren"
    }
   ],
-  "last_checked": "2026-12-25T12:52+01:00",
-  "status": "geändert",
+  "last_checked": "2026-12-26T12:22+01:00",
+  "status": "unverändert",
   "hash": "52e544fbdd1917d06668aee9df21f30381831a0b15b586a9e7d89fcbc27d26ad",
   "first_seen": "2026-10-28T09:37+01:00",
   "last_changed": "2026-12-25T12:52+01:00"
  },
  "https://www.gesetzblatt.bremen.de/fastmedia/218/2024_06_25_GBl_Nr_0060_signed.pdf": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "fehler",
   "error": "HTTP Error 403: Forbidden"
  },
  "https://www.gesetze-bayern.de/Content/Document/BayBO-57": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "unverändert",
   "hash": "b358672e40a8168f98b9e87d4d5960024bbdeab974d3d4f7912e6a406e17b8d1",
   "first_seen": "2026-10-28T09:37+01:00"
  },
  "https://www.gesetze-bayern.de/Content/Document/BayBO-6": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "unverändert",
   "hash": "834624ff5446be33e820ce01cc9ecb695f3be1c0dbb37b25d6d03a23ed39c0aa",
   "first_seen": "2026-10-28T09:37+01:00"
  },
  "https://www.gesetze-rechtsprechung.sh.juris.de/bssh/document/jlr-BauOSH2024pP6": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "fehler",
   "error": "<urlopen error timed out>"
  },
  "https://www.gesetze-rechtsprechung.sh.juris.de/bssh/document/jlr-BauOSH2024pP61": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "fehler",
   "error": "<urlopen error timed out>"
  },
@@ -124,7 +124,7 @@
     "diff": "--- alt\n+++ neu\n@@ -248,3 +248,3 @@\n Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren\n-Quellen (ABl. EU 2018 Nr . L 328 S. 82) fallen,\n+Quellen (ABl. EU 2018 Nr. L 328 S. 82) fallen,\n 3. Gebäude mit mehr als 1600 m² Grundfläche des Geschosses mit der größten"
    }
   ],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "fehler",
   "hash": "07a7c7b8b9fcbbf7b94e3123d77c3458dea2f7f6780a97469d6513907920b9cd",
   "first_seen": "2026-10-28T09:37+01:00",
@@ -133,31 +133,35 @@
  },
  "https://www.landesrecht-mv.de/bsmv/document/jlr-BauOMV2015pP6": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "fehler",
   "error": "<urlopen error timed out>"
  },
  "https://www.landesrecht-mv.de/bsmv/document/jlr-BauOMV2015pP61": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "fehler",
   "error": "<urlopen error timed out>"
  },
  "https://www.landesrecht.sachsen-anhalt.de/bsst/document/jlr-BauOST2013rahmen": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "fehler",
   "error": "<urlopen error timed out>"
  },
  "https://www.landtag-bw.de/files/live/sites/LTBW/files/dokumente/gesetzblaetter/2026/GBl2026044.pdf": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "unverändert",
   "hash": "2b530e779eecbac1221f1379a57a8712aa2e58aa8f2b73cf7c45e51102ea641c",
   "first_seen": "2026-10-28T09:37+01:00"
  },
  "https://www.revosax.sachsen.de/vorschrift/1779": {
   "changes": [
+   {
+    "date": "2026-12-26T12:22+01:00",
+    "diff": "--- alt\n+++ neu\n@@ -2151,3 +2151,3 @@\n Stand vom\n-25.12.2026\n+26.12.2026\n Herausgeber: Sächsische Staatskanzlei https://www.sk.sachsen.de/"
+   },
    {
     "date": "2026-12-25T12:52+01:00",
     "diff": "--- alt\n+++ neu\n@@ -2151,3 +2151,3 @@\n Stand vom\n-24.12.2026\n+25.12.2026\n Herausgeber: Sächsische Staatskanzlei https://www.sk.sachsen.de/"
@@ -193,21 +197,17 @@
    {
     "date": "2026-12-17T12:21+01:00",
     "diff": "--- alt\n+++ neu\n@@ -2152,3 +2152,3 @@\n Stand vom\n-16.12.2026\n+17.12.2026\n Herausgeber: Sächsische Staatskanzlei https://www.sk.sachsen.de/"
-   },
-   {
-    "date": "2026-12-16T01:51+01:00",
-    "diff": "--- alt\n+++ neu\n@@ -2152,3 +2152,3 @@\n Stand vom\n-14.12.2026\n+16.12.2026\n Herausgeber: Sächsische Staatskanzlei https://www.sk.sachsen.de/"
    }
   ],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "geändert",
-  "hash": "49b1b696700f6131dd64bc4417b402cfa2c1bf88b5ffb3afc3e2ad7d28770b58",
+  "hash": "964c6e4b6c7d247a7ebeee5d7bae8565c79ae8dbb80f4178b02d68d78fc43e12",
   "first_seen": "2026-10-28T09:37+01:00",
-  "last_changed": "2026-12-25T12:52+01:00"
+  "last_changed": "2026-12-26T12:22+01:00"
  },
  "https://www.rv.hessenrecht.hessen.de/perma?j=BauO_HE": {
   "changes": [],
-  "last_checked": "2026-12-25T12:52+01:00",
+  "last_checked": "2026-12-26T12:22+01:00",
   "status": "fehler",
   "error": "<urlopen error timed out>"
  }
