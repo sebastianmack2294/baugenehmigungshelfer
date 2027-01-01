@@ -7,9 +7,9 @@ Suche ausführen
 Navigation
 Inhaltsverzeichnis
 Bereich reduzierenBayerische Bauordnung (BayBO) in der Fassung der Bekanntmachung vom 14. August 2007 (GVBl. S. 588) BayRS 2132-1-B (Art. 1–84)
-Bereich erweiternErster Teil Allgemeine Vorschriften (Art. 1–3)
-Bereich erweiternZweiter Teil Das Grundstück und seine Bebauung (Art. 4–7)
-Bereich erweiternDritter Teil Bauliche Anlagen (Art. 8–48)
+Bereich erweiternErster Teil Allgemeine Vorschriften (Art. 1–4)
+Bereich erweiternZweiter Teil Das Grundstück und seine Bebauung (Art. 5–7)
+Bereich erweiternDritter Teil Bauliche Anlagen (Art. 8–48b)
 Bereich erweiternVierter Teil Die am Bau Beteiligten (Art. 49–52)
 Bereich reduzierenFünfter Teil Bauaufsichtsbehörden, Verfahren (Art. 53–78)
 Bereich erweiternAbschnitt I Bauaufsichtsbehörden (Art. 53–54)
@@ -27,7 +27,7 @@ Bereich erweiternAchter Teil Übergangs- und Schlussvorschriften (Art. 83–84)
 Anlage (nicht mehr belegt)
 Inhalt
 BayBO
-Text gilt ab: 01.05.2026
+Text gilt ab: 01.01.2027
 Fassung: 14.08.2007
 Gesamtansicht
 Download
@@ -68,7 +68,7 @@ Solarenergieanlagen und Sonnenkollektoren
 aa)
 in, auf und an Dach- und Außenwandflächen sowie, soweit sie in, auf oder an einer bestehenden baulichen Anlage errichtet werden, die damit verbundene Änderung der Nutzung oder der äußeren Gestalt der Anlage,
 bb)
-die gemäß § 35 Abs. 1 Nr. 8 BauGB zulässig sind, im Übrigen gebäudeunabhängig mit einer Höhe bis zu 3 m und einer Gesamtlänge bis zu 9 m,
+die gemäß § 35 Abs. 1 Nr. 8 Buchst. b BauGB zulässig sind, im Übrigen gebäudeunabhängig mit einer Höhe bis zu 3 m und einer Gesamtlänge bis zu 9 m,
 b)
 Kleinwindkraftanlagen mit einer freien Höhe bis zu 15 m,
 c)
@@ -204,7 +204,7 @@ andere unbedeutende Anlagen oder unbedeutende Teile von Anlagen wie Hauseingangs
 17.
 alle baulichen Anlagen inländischer öffentlicher Stellen auf Militärgelände,
 18.
-Dachgeschossausbauten zu Wohnzwecken einschließlich der Errichtung von Dachgauben und im Anwendungsbereich des § 34 Abs. 1 Satz 1 BauGB der Einbau weiterer Wohnungen in bestehende Gebäude, wenn die Konstruktion und die äußere Gestalt des Gebäudes im Übrigen nicht verändert werden.
+Dachgeschossausbauten zu Wohnzwecken einschließlich der Errichtung von Dachgauben sowie Dacheinschnitten und im Anwendungsbereich des § 34 Abs. 1 Satz 1 BauGB der Einbau weiterer Wohnungen in bestehende Gebäude, wenn die Konstruktion und die äußere Gestalt des Gebäudes im Übrigen nicht verändert werden.
 (2) Unbeschadet des Abs. 1 sind verfahrensfrei
 1.
 Garagen mit einer Nutzfläche bis zu 100 m2 sowie überdachte Stellplätze,
@@ -232,7 +232,7 @@ luftrechtlich zugelassenen Flugplätzen dienende Anlagen, ausgenommen Gebäude, 
 Antennen und Antennen tragende Masten für den Mobilfunk und die zugehörigen Versorgungseinheiten mit einem Brutto-Rauminhalt bis zu 30 m3, die zur Schließung von Versorgungslücken für längstens 24 Monate aufgestellt werden,
 3.
 Instandsetzungsarbeiten.
-2Für nach Satz 1 Nr. 1 verfahrensfreie Anlagen gelten die Art. 61 bis 62b entsprechend. 3Für nach Satz 1 Nr. 2 verfahrensfreie Anlagen sowie Instandsetzungsarbeiten nach Satz 1 Nr. 3 gelten die Art. 61, 62, 62a Abs. 1, 2 Satz 1, 3 und 4 sowie Art. 62b Abs. 1 entsprechend. 4Der Bauherr hat die Aufstellung verfahrensfreier Anlagen nach Satz 1 Nr. 2 sowie Instandsetzungsarbeiten nach Satz 1 Nr. 3 mindestens zwei Wochen vorher der Bauaufsichtsbehörde anzuzeigen.
+2Für nach Satz 1 Nr. 1 verfahrensfreie Anlagen gelten die Art. 61 bis 62b entsprechend. 3Für nach Satz 1 Nr. 2 verfahrensfreie Anlagen sowie Instandsetzungsarbeiten nach Satz 1 Nr. 3 gelten die Art. 61, 62, 62a Abs. 1, 2 Satz 1, 3 und 4 entsprechend. 4Der Bauherr hat die Aufstellung verfahrensfreier Anlagen nach Satz 1 Nr. 2 sowie Instandsetzungsarbeiten nach Satz 1 Nr. 3 mindestens zwei Wochen vorher der Bauaufsichtsbehörde anzuzeigen.
 (4) Verfahrensfrei ist die Änderung der Nutzung von Anlagen, wenn
 1.
 für die neue Nutzung keine anderen öffentlich-rechtlichen Anforderungen nach Art. 60 Satz 1 und Art. 62 bis 62b als für die bisherige Nutzung in Betracht kommen, wobei andere öffentlich-rechtliche Anforderungen in diesem Sinne die Verfahrensfreiheit unberührt lassen, soweit die neue Nutzung gebietstypisch im jeweiligen Baugebiet nach den Vorschriften der Baunutzungsverordnung allgemein zulässig ist und kein Sonderbau betroffen ist, oder

@@ -7,13 +7,12 @@ Suche ausführen
 Navigation
 Inhaltsverzeichnis
 Bereich reduzierenBayerische Bauordnung (BayBO) in der Fassung der Bekanntmachung vom 14. August 2007 (GVBl. S. 588) BayRS 2132-1-B (Art. 1–84)
-Bereich erweiternErster Teil Allgemeine Vorschriften (Art. 1–3)
-Bereich reduzierenZweiter Teil Das Grundstück und seine Bebauung (Art. 4–7)
-Art. 4 Bebauung der Grundstücke mit Gebäuden
+Bereich erweiternErster Teil Allgemeine Vorschriften (Art. 1–4)
+Bereich reduzierenZweiter Teil Das Grundstück und seine Bebauung (Art. 5–7)
 Art. 5 Zugänge und Zufahrten auf den Grundstücken
 Art. 6 Abstandsflächen, Abstände
 Art. 7 Begrünung
-Bereich erweiternDritter Teil Bauliche Anlagen (Art. 8–48)
+Bereich erweiternDritter Teil Bauliche Anlagen (Art. 8–48b)
 Bereich erweiternVierter Teil Die am Bau Beteiligten (Art. 49–52)
 Bereich erweiternFünfter Teil Bauaufsichtsbehörden, Verfahren (Art. 53–78)
 Bereich erweiternSechster Teil Ordnungswidrigkeiten, Rechtsvorschriften (Art. 79–81a)
@@ -22,7 +21,7 @@ Bereich erweiternAchter Teil Übergangs- und Schlussvorschriften (Art. 83–84)
 Anlage (nicht mehr belegt)
 Inhalt
 BayBO
-Text gilt ab: 01.05.2026
+Text gilt ab: 01.01.2027
 Fassung: 14.08.2007
 Gesamtansicht
 Download
@@ -84,6 +83,7 @@ gebäudeunabhängige Solaranlagen mit einer Höhe bis zu 3 m und einer Gesamtlä
 3.
 Stützmauern und geschlossene Einfriedungen in Gewerbe- und Industriegebieten, außerhalb dieser Baugebiete mit einer Höhe bis zu 2 m.
 2Die Länge der die Abstandsflächentiefe gegenüber den Grundstücksgrenzen nicht einhaltenden Bebauung nach den Nrn. 1 und 2 darf auf einem Grundstück insgesamt 15 m nicht überschreiten.
+(8) Abweichend von den Abs. 1 bis 6 ist der Ersatz von rechtmäßig bestehenden Gebäuden oder Gebäudeteilen unter Wahrung bisheriger Abmessungen mit den bislang bestehenden Abstandsflächen zulässig.
 Bayern.de
 BayernPortal
 Datenschutz
